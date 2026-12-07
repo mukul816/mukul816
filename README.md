@@ -1,11 +1,10 @@
 # Hi, I'm Mukul 👋
+**Business, Data & Financial Analyst** | MA Economics, Central University of Haryana (2026)
 
-## Data & Business Analyst | Applied Economist | SQL · Python · Power BI · Excel
+I work across three connected skill sets: business analysis (requirements gathering, stakeholder reporting, KPI design, process and risk analysis), technical analytics (SQL, Python, Power BI) and financial analysis (three-statement modeling, DCF valuation, credit risk). That means I can go from "what does the business need to know" all the way to "here's the dashboard/model that proves it."
+## Financial Analysis Skills
 
-I'm a Data & Business Analyst with an academic foundation in Economics (M.A.) that shapes how I approach every problem: start with the business question, find the right data, test it rigorously, and turn the answer into a recommendation someone can act on.
-
-I work across two connected skill sets — **business analysis** (requirements gathering, stakeholder reporting, KPI design, process and risk analysis) and **technical analytics** (SQL, Python, Power BI, econometrics) — which means I can go from "what does the business need to know" all the way to "here's the dashboard/model that proves it."
-
+- **Valuation & Equity Research:** Three-statement modeling, DCF valuation, WACC and growth sensitivity, net debt/EBITDA tracking, equity research report writing
 ---
 
 ## Business Analysis Skills
@@ -77,12 +76,12 @@ EDA on Amazon sales data to surface category-level performance and business oppo
 - Build the SQL/Python pipeline and the Power BI/Excel dashboard, end to end
 - Apply rigorous statistical/econometric methods when "is this real or noise" matters
 - Communicate findings in language decision-makers can act on, not just charts
-
+-Three-statement modeling, DCF valuation, WACC and growth sensitivity, net debt/EBITDA tracking, equity research report writing
 ---
 
 ## Career Focus
 
-Actively looking for entry-level roles in: **Business Analyst · Data Analyst · BI Analyst · MIS Analyst · Economic/Research Analyst**
+Seeking opportunities that combine data analysis, financial analysis, business understanding, and structured problem-solving to help organizations make better, faster decisions and improve operational processes.
 
 ---
 
